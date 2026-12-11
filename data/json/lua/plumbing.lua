@@ -128,7 +128,7 @@ local get_activity_label =
 ---@param mode string
 ---@return string
 local get_fixture_label =
-  function(mode) return mode == wash_mode.bath and locale.gettext("bath") or locale.gettext("shower") end
+  function(mode) return mode == wash_mode.bath and locale.gettext("bathtub") or locale.gettext("shower") end
 
 ---@param mode string
 ---@return string
